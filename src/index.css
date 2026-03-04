@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-doodle-bg: #f5f0e1;
+  --color-doodle-purple: #8e84e5;
+  --color-doodle-pink: #f283d1;
+  --color-doodle-yellow: #f6e05e;
+  --color-doodle-green: #9ae6b4;
+  --color-doodle-blue: #63b3ed;
+  --color-doodle-orange: #fbd38d;
+
+  --font-doodle: "Short Stack", cursive;
+}
+
+@layer base {
+  body {
+    @apply bg-doodle-bg text-black;
+    margin: 0;
+    padding: 0;
+    display: block;
+    min-width: auto;
+    min-height: auto;
+  }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: fit-content;
+  animation: marquee 30s linear infinite;
+}
